@@ -1,0 +1,11 @@
+2026-03-14T12:02:51 | INFO     | === MLOps Pipeline START ===
+2026-03-14T12:02:51 | INFO     | Input: data.csv | Config: config.yaml | Output: metrics.json | Log: run.log
+2026-03-14T12:02:51 | INFO     | Config loaded and validated | seed=20 window=5 version=v1
+2026-03-14T12:02:51 | DEBUG    | NumPy random seed set to 20
+2026-03-14T12:02:51 | INFO     | Dataset loaded | rows=10000 columns=['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-03-14T12:02:51 | INFO     | Computing rolling mean | window=5
+2026-03-14T12:02:51 | DEBUG    | Rows excluded from signal (warm-up period): 4
+2026-03-14T12:02:51 | INFO     | Signal generation complete | valid_rows=9996 excluded_warmup=4
+2026-03-14T12:02:51 | INFO     | Metrics summary | rows_processed=9996 signal_rate=0.4991 latency_ms=21
+2026-03-14T12:02:51 | INFO     | Metrics written to metrics.json
+2026-03-14T12:02:51 | INFO     | === MLOps Pipeline END | status=success ===
