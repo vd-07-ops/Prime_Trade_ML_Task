@@ -105,15 +105,7 @@ The container:
 
 > `rows_processed` is 9996 because `window=5` excludes the first 4 warm-up rows.
 
-### Error output format
 
-```json
-{
-  "version": "v1",
-  "status": "error",
-  "error_message": "Description of what went wrong"
-}
-```
 
 The metrics file is **always written**, even on failure.
 
